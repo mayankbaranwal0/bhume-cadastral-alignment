@@ -1,0 +1,23 @@
+[project]
+name = "bhume-cadastral-alignment"
+version = "0.1.0"
+description = "BhuMe boundary take-home — cadastral boundary alignment"
+readme = "docs/README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "geopandas>=1.0",
+    "pandas>=2.0",
+    "pyproj>=3.5",
+    "rasterio>=1.3",
+    "shapely>=2.0",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pillow>=10.0",
+    "matplotlib>=3.7",     # diagnostic / experiment figures
+    "scikit-image>=0.22",  # edge-fusion experiment (probe_fusion.py)
+]
+
+# The `bhume` helpers are imported directly from the project root (see quickstart.py);
+# uv only needs to manage the dependencies above, not build this as a package.
+[tool.uv]
+package = false

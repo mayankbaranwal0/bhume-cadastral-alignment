@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# uv-managed virtual environment (recreate with `uv sync`)
+.venv/
+
+# macOS Finder metadata (sneaks in from any Mac that opens the repo)
+.DS_Store

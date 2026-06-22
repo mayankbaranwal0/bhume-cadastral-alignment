@@ -1,0 +1,30 @@
+[
+    {
+        "slug": "34855_vadnerbhairav_chandavad_nashik",
+        "label": "Vadnerbhairav",
+        "colour": "#66ff99",
+        "district": "Nashik",
+        "taluka": "Chandavad",
+        "bucket": "open_agrarian",
+        "selection_reason": "Large-parcel agrarian village with moderate density.",
+        "plot_count": 2457,
+        "area_km2": 54.2,
+        "median_plot_sqm": 7753,
+        "n_area_mismatch_gt10pct": 1461,
+        "n_multi_survey": 249
+    },
+    {
+        "slug": "12429_malatavadi_chandgad_kolhapur",
+        "label": "Malatavadi",
+        "colour": "#33ddff",
+        "district": "Kolhapur",
+        "taluka": "Chandgad",
+        "bucket": "mixed_small_large",
+        "selection_reason": "Mixed parcel sizes; compact enough to stress settlement/agriculture transitions.",
+        "plot_count": 2508,
+        "area_km2": 5.8,
+        "median_plot_sqm": 872,
+        "n_area_mismatch_gt10pct": 1448,
+        "n_multi_survey": 196
+    }
+]
